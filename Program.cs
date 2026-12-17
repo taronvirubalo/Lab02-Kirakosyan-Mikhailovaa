@@ -60,3 +60,28 @@ Console.Write("Введите название вашей группы: ");
 string enteredGroup = Console.ReadLine();
 
 Console.WriteLine($"Здравствуйте, {enteredName} из группы {enteredGroup}!");
+
+Console.WriteLine();
+Console.WriteLine("Ввод чисел: Convert и Parce");
+
+Console.Write("Введите ваш год рождения: ");
+string birthYearInput = Console.ReadLine();
+
+int birthYearConvert = Convert.ToInt32(birthYearInput);
+int birthYearParce = int.Parse(birthYearInput);
+
+Console.WriteLine($"Convert.ToInt32: {birthYearConvert}");
+Console.WriteLine($"int.Parce:       {birthYearParce}");
+Console.WriteLine($"В 2030 году вам будет: {2030 - birthYearConvert} лет");
+
+
+Console.WriteLine();
+Console.WriteLine("Ввод чисел: TryParce");
+
+Console.Write("Введите количество прочитанных книг за семестр: ");
+string booksInput = Console.ReadLine();
+
+bool wasSuccessful = int.TryParse(booksInput, out int booksCount);
+
+Console.WriteLine($"Удалось преобразовать: {wasSuccessful}");
+Console.WriteLine($"Значение переменной booksCount: {booksCount}");

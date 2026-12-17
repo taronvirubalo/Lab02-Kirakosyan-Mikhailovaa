@@ -14,3 +14,4 @@ C:\Users\Тарон\Documents\Lab02-Kirakosyan-Mikhailova\obj\Debug\net11.0\Lab0
 C:\Users\Тарон\Documents\Lab02-Kirakosyan-Mikhailova\obj\Debug\net11.0\Lab02-Kirakosyan-Mikhailova.genruntimeconfig.cache
 C:\Users\Тарон\Documents\Lab02-Kirakosyan-Mikhailova\obj\Debug\net11.0\ref\Lab02-Kirakosyan-Mikhailova.dll
 C:\Users\Тарон\Documents\Lab02-Kirakosyan-Mikhailova\obj\Debug\net11.0\Lab02-Ki.72843A19.Up2Date
+C:\Users\Тарон\Documents\Lab02-Kirakosyan-Mikhailova\obj\Debug\net11.0\Lab02-Kirakosyan-Mikhailova.sourcelink.json

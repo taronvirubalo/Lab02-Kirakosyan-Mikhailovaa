@@ -1,0 +1,16 @@
+C:\Users\Тарон\Documents\Lab02-Kirakosyan-Mikhailova\bin\Debug\net11.0\Lab02-Kirakosyan-Mikhailova.exe
+C:\Users\Тарон\Documents\Lab02-Kirakosyan-Mikhailova\bin\Debug\net11.0\Lab02-Kirakosyan-Mikhailova.deps.json
+C:\Users\Тарон\Documents\Lab02-Kirakosyan-Mikhailova\bin\Debug\net11.0\Lab02-Kirakosyan-Mikhailova.runtimeconfig.json
+C:\Users\Тарон\Documents\Lab02-Kirakosyan-Mikhailova\bin\Debug\net11.0\Lab02-Kirakosyan-Mikhailova.runtimeconfig.dev.json
+C:\Users\Тарон\Documents\Lab02-Kirakosyan-Mikhailova\bin\Debug\net11.0\Lab02-Kirakosyan-Mikhailova.dll
+C:\Users\Тарон\Documents\Lab02-Kirakosyan-Mikhailova\bin\Debug\net11.0\Lab02-Kirakosyan-Mikhailova.pdb
+C:\Users\Тарон\Documents\Lab02-Kirakosyan-Mikhailova\obj\Debug\net11.0\Lab02-Kirakosyan-Mikhailova.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Тарон\Documents\Lab02-Kirakosyan-Mikhailova\obj\Debug\net11.0\Lab02-Kirakosyan-Mikhailova.AssemblyInfoInputs.cache
+C:\Users\Тарон\Documents\Lab02-Kirakosyan-Mikhailova\obj\Debug\net11.0\Lab02-Kirakosyan-Mikhailova.AssemblyInfo.cs
+C:\Users\Тарон\Documents\Lab02-Kirakosyan-Mikhailova\obj\Debug\net11.0\Lab02-Kirakosyan-Mikhailova.csproj.CoreCompileInputs.cache
+C:\Users\Тарон\Documents\Lab02-Kirakosyan-Mikhailova\obj\Debug\net11.0\Lab02-Kirakosyan-Mikhailova.dll
+C:\Users\Тарон\Documents\Lab02-Kirakosyan-Mikhailova\obj\Debug\net11.0\refint\Lab02-Kirakosyan-Mikhailova.dll
+C:\Users\Тарон\Documents\Lab02-Kirakosyan-Mikhailova\obj\Debug\net11.0\Lab02-Kirakosyan-Mikhailova.pdb
+C:\Users\Тарон\Documents\Lab02-Kirakosyan-Mikhailova\obj\Debug\net11.0\Lab02-Kirakosyan-Mikhailova.genruntimeconfig.cache
+C:\Users\Тарон\Documents\Lab02-Kirakosyan-Mikhailova\obj\Debug\net11.0\ref\Lab02-Kirakosyan-Mikhailova.dll
+C:\Users\Тарон\Documents\Lab02-Kirakosyan-Mikhailova\obj\Debug\net11.0\Lab02-Ki.72843A19.Up2Date

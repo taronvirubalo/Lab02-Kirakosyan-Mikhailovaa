@@ -85,3 +85,31 @@ bool wasSuccessful = int.TryParse(booksInput, out int booksCount);
 
 Console.WriteLine($"Удалось преобразовать: {wasSuccessful}");
 Console.WriteLine($"Значение переменной booksCount: {booksCount}");
+
+
+Console.Write("Введите имя и фамилию: ");
+string fullName = Console.ReadLine() ?? "";
+
+Console.Write("Введите группу: ");
+string group = Console.ReadLine() ?? "";
+
+Console.Write("Введите год рождения: ");
+int birthYear = int.Parse(Console.ReadLine() ?? "0");
+
+Console.Write("Введите средний балл: ");
+double gpa = double.Parse(Console.ReadLine()!.Replace(',', '.'), 
+    System.Globalization.CultureInfo.InvariantCulture);
+
+Console.Write("Введите любимую букву: ");
+char favLetter = Console.ReadLine()![0];
+
+int ageIn2030 = 2030 - birthYear;
+bool isHighGpa = gpa >= 4.0;
+
+Console.WriteLine();
+Console.WriteLine("Анкета");
+Console.WriteLine($"{fullName}, группа {group}");
+Console.WriteLine($"Год рождения: {birthYear} (в 2030 будет {ageIn2030} год)");
+Console.WriteLine($"Средний балл: {gpa}");
+Console.WriteLine($"Любимая буква: {favLetter}");
+Console.WriteLine($"Балл >= 4.0: {isHighGpa}");
